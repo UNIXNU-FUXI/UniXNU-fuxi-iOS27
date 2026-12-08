@@ -145,6 +145,7 @@ kernel_args = [
   "jetsam-min-mb=256",
   "native-source-storage=1",
   "native-ufs-root=1",
+  "vermeer-root-partition=unixnu",
   "data-persist=2",
   "owner-staged-apps=1",
   "-apfs_shared_datavolume",
